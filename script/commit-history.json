@@ -171,17 +171,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "ed7816604d15d848fb71b9f401b28a0e03e85691",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T04:03:27.000Z",
       "message": "feat(parking): calcular monto total basado en tramos y tarifas con tests",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/ed7816604d15d848fb71b9f401b28a0e03e85691"
     },
     "stats": {
       "total": 67,
       "additions": 67,
       "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 21,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T04:50:20.000Z",
+      "message": "feat(html): agregar estructura base y formulario para calculadora de tarifa",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 47,
+      "additions": 31,
+      "deletions": 16,
       "date": "2025-09-11"
     },
     "coverage": 100,
