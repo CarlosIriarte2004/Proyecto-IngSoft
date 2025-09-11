@@ -152,16 +152,35 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "ecf69166c3db1f9855a48a6cb46afde3e0811ba9",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T04:03:04.000Z",
       "message": "Implementar función dividirTramosDiurnoNocturno y tests asociados",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/ecf69166c3db1f9855a48a6cb46afde3e0811ba9"
     },
     "stats": {
       "total": 76,
       "additions": 76,
+      "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 21,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T04:03:27.000Z",
+      "message": "feat(parking): calcular monto total basado en tramos y tarifas con tests",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 67,
+      "additions": 67,
       "deletions": 0,
       "date": "2025-09-11"
     },
