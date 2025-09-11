@@ -228,17 +228,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "1e2620a2f4e647ba1a4455582511fb6eea211f4f",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T04:50:38.000Z",
       "message": "feat(js): implementar lógica de cálculo y validaciones del formulario",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/1e2620a2f4e647ba1a4455582511fb6eea211f4f"
     },
     "stats": {
       "total": 50,
       "additions": 50,
       "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 21,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T05:47:18.000Z",
+      "message": "feat(core): agregar archivo de funcionalidades del sistema",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 25,
+      "additions": 24,
+      "deletions": 1,
       "date": "2025-09-11"
     },
     "coverage": 100,

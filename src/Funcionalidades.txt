@@ -1,0 +1,23 @@
+-- FUNCIONALIDADES --
+1.	Ingreso de fecha y hora de entrada.
+El sistema permite al usuario ingresar la fecha y la hora en la que el vehículo entra al estacionamiento.
+2.	Ingreso de fecha y hora de salida.
+El usuario puede ingresar la fecha y la hora en que el vehículo sale del estacionamiento.
+3.	Validación de que la salida no sea menor que la entrada.
+Se verifica que la hora de salida no sea anterior a la de entrada, asegurando que la información ingresada sea válida.
+4.	Cálculo de horas cobrables por hora o fracción (redondeo hacia arriba).
+Las horas de estacionamiento se calculan redondeando hacia arriba, es decir, si el tiempo es de una fracción de hora, se cobra como si fuera una hora completa.
+5.	Aplicación de la tarifa base diurna (Bs 10.00 por hora o fracción).
+Se aplica una tarifa de Bs 10.00 por cada hora o fracción de hora durante el día.
+6.	División de estadía en tramos diurnos/nocturnos cuando cruza límites de horario.
+Si la estadía cruza entre el día y la noche, se divide el tiempo en dos tramos: uno diurno (con tarifa base) y uno nocturno (con tarifa reducida).
+7.	Cálculo del monto total basado en tramos y tarifas con tests.
+Se calcula el monto total de acuerdo con los tramos diurnos y nocturnos, y se han creado pruebas para verificar que los cálculos sean correctos.
+
+LINKS
+
+https://github.com/CarlosIriarte2004/Proyecto-IngSoft.git
+
+https://tddlab-hosting-firebase.web.app/graph?repoOwner=CarlosIriarte2004&repoName=Proyecto-IngSoft&submissionId=434
+
+https://famous-bienenstitch-313923.netlify.app/
