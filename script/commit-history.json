@@ -133,12 +133,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "3e8d8dcd092d2fb04d6233becdefea985e25377e",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T03:41:49.000Z",
       "message": "feat(tarifa): implementar tarifa base diurna de Bs 10.00 por hora",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/3e8d8dcd092d2fb04d6233becdefea985e25377e"
     },
     "stats": {
       "total": 14,
@@ -148,6 +148,25 @@
     },
     "coverage": 100,
     "test_count": 15,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T04:03:04.000Z",
+      "message": "Implementar función dividirTramosDiurnoNocturno y tests asociados",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 76,
+      "additions": 76,
+      "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 21,
     "failed_tests": 0,
     "conclusion": "success"
   }
