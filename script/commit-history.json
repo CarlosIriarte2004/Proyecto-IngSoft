@@ -38,12 +38,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "708d5748f0d3df98758a2696b23ff5a6813db9d6",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T00:35:36.000Z",
       "message": "feat(validación): asegurar que la hora de salida no sea menor que la de entrada",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/708d5748f0d3df98758a2696b23ff5a6813db9d6"
     },
     "stats": {
       "total": 21,
@@ -53,6 +53,25 @@
     },
     "coverage": 100,
     "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T01:00:09.000Z",
+      "message": "feat(tarifa): cálculo de horas cobrables con redondeo hacia arriba",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 26,
+      "additions": 26,
+      "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 11,
     "failed_tests": 0,
     "conclusion": "success"
   }
