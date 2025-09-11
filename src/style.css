@@ -1,0 +1,132 @@
+/* Reset básico para consistencia */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f8fa;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #007acc;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-align: center;
+  width: 100%;
+  max-width: 480px;
+}
+
+form#tarifa-form {
+  background: #fff;
+  padding: 30px 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: #444;
+}
+
+input[type="datetime-local"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.8px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+input[type="datetime-local"]:focus {
+  outline: none;
+  border-color: #007acc;
+  box-shadow: 0 0 6px #007acc88;
+}
+
+label input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.1);
+  vertical-align: middle;
+}
+
+button[type="submit"],
+button#limpiar-btn {
+  background-color: #007acc;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+button[type="submit"]:hover,
+button#limpiar-btn:hover {
+  background-color: #005fa3;
+}
+
+button#limpiar-btn {
+  margin-top: 10px;
+}
+
+#error-msg {
+  color: #d93025;
+  font-weight: 600;
+  margin-top: 10px;
+  min-height: 20px;
+  text-align: center;
+}
+
+#resultado {
+  background: #e6f0fa;
+  padding: 12px 18px;
+  margin-top: 18px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  color: #003d99;
+  min-height: 40px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  body {
+    padding: 20px 10px;
+  }
+  
+  h1 {
+    font-size: 1.6rem;
+  }
+  
+  form#tarifa-form {
+    padding: 20px 20px 30px;
+  }
+  
+  button[type="submit"],
+  button#limpiar-btn {
+    font-size: 1rem;
+    padding: 12px 0;
+  }
+}
+
