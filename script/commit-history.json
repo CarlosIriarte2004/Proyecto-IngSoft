@@ -114,12 +114,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "9a9d05b2031c2287e4f5ad0455ddf2e08175b3c3",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T03:40:12.000Z",
       "message": "feat(cálculo): implementar cálculo de horas cobrables con redondeo hacia arriba",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/9a9d05b2031c2287e4f5ad0455ddf2e08175b3c3"
     },
     "stats": {
       "total": 33,
@@ -129,6 +129,25 @@
     },
     "coverage": 100,
     "test_count": 14,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T03:41:49.000Z",
+      "message": "feat(tarifa): implementar tarifa base diurna de Bs 10.00 por hora",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 14,
+      "additions": 14,
+      "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 15,
     "failed_tests": 0,
     "conclusion": "success"
   }
