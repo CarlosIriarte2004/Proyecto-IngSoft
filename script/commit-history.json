@@ -1,11 +1,11 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "2d8512e145f1682c61d3cdb1fd237a99901727c0",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-09T14:18:01.000Z",
       "message": "feat(validation): bloquear salida anterior a la entrada",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/2d8512e145f1682c61d3cdb1fd237a99901727c0"
     },
     "stats": {
       "total": 30,
@@ -15,6 +15,25 @@
     },
     "coverage": 100,
     "test_count": 4,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T00:33:31.000Z",
+      "message": "feat(validación): ingresar hora de salida y validar que no sea anterior a la entrada",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 21,
+      "additions": 21,
+      "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 6,
     "failed_tests": 0,
     "conclusion": "success"
   }
