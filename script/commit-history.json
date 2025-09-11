@@ -76,17 +76,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "ea0ace758f397653b6a73647d0274f671936f158",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T01:22:34.000Z",
       "message": "feat(tarifa): aplicar tarifa base diurna de Bs 10.00 por hora",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/ea0ace758f397653b6a73647d0274f671936f158"
     },
     "stats": {
       "total": 21,
       "additions": 21,
       "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 14,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T03:38:33.000Z",
+      "message": "feat(validación): agregar validación para asegurar que la hora de salida no sea anterior a la entrada",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 2,
+      "additions": 1,
+      "deletions": 1,
       "date": "2025-09-11"
     },
     "coverage": 100,
