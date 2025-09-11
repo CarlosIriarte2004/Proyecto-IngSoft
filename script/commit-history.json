@@ -209,16 +209,35 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "4147173a9f031c11f1e29dc54c03eb282567f995",
     "author": "Carlitos",
     "commit": {
       "date": "2025-09-11T04:50:29.000Z",
       "message": "style(css): agregar estilos para mejorar diseño y usabilidad del formulario",
-      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/4147173a9f031c11f1e29dc54c03eb282567f995"
     },
     "stats": {
       "total": 132,
       "additions": 132,
+      "deletions": 0,
+      "date": "2025-09-11"
+    },
+    "coverage": 100,
+    "test_count": 21,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-09-11T04:50:38.000Z",
+      "message": "feat(js): implementar lógica de cálculo y validaciones del formulario",
+      "url": "https://github.com/CarlosIriarte2004/Proyecto-IngSoft/commit/HEAD"
+    },
+    "stats": {
+      "total": 50,
+      "additions": 50,
       "deletions": 0,
       "date": "2025-09-11"
     },
